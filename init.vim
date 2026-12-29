@@ -71,11 +71,3 @@ nnoremap <M-l> 3zl
 
 nnoremap <M-ScrollWheelUp> 5zh
 nnoremap <M-ScrollWheelDown> 5zl
-
-tnoremap <ESC><ESC> <C-\><C-n>
-for [v, a] in [["h", "LEFT"], ["l", "RIGHT"], ["k", "UP"], ["j", "DOWN"]]
-    execute "tnoremap " . $"<M-{v}> " . $"<{a}>"
-    execute "tnoremap " . $"<C-M-{v}> " . $"<C-{a}>"
-    execute "cnoremap " . $"<M-{v}> " . $"<{a}>"
-    execute "cnoremap " . $"<C-M-{v}> " . $"<C-{a}>"
-endfor

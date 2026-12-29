@@ -1,5 +1,12 @@
 local langs = {
   {
+    name = "vala",
+    lsp = "",
+    mason_name = "",
+    twospace_indent = "",
+    ft = "vala",
+  },
+  {
     name = "python",
     lsp = "basedpyright",
   },
