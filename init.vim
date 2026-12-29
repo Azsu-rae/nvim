@@ -20,11 +20,12 @@ lua vim.diagnostic.config { virtual_text = true }
 
 " treesitter seems to set foldexpr automatically
 set foldmethod=expr
+set foldexpr=v:lua.vim.treesitter.foldexpr()
 set foldlevel=99
 
 set path+=**
 set wildignorecase
-set wildignore+=*.class,*.jar,**/node_modules/**,**/__pycache__/**
+set wildignore+=*.class,*.jar,**/node_modules/**,**/__pycache__/**,**/doc/**,*.svg
 
 set nowrap
 set cursorline
