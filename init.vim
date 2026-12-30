@@ -1,5 +1,5 @@
 
-colorscheme default
+colorscheme elflord
 lua require('vim._core.ui2').enable()
 
 if !empty(glob(stdpath("config") .. '/preferences.vim'))
